@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Ly_Van_Hiep.props" />
+</Project>

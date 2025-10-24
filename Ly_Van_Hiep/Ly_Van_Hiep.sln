@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ly_Van_Hiep", "Ly_Van_Hiep\Ly_Van_Hiep.csproj", "{3E1F7152-34A9-4C7D-AECC-21659045B607}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client_SinhVien", "Client_SinhVien\Client_SinhVien.csproj", "{BF782AE5-6ECB-4563-A3C4-7490B2A52DD1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E1F7152-34A9-4C7D-AECC-21659045B607}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E1F7152-34A9-4C7D-AECC-21659045B607}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E1F7152-34A9-4C7D-AECC-21659045B607}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E1F7152-34A9-4C7D-AECC-21659045B607}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF782AE5-6ECB-4563-A3C4-7490B2A52DD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF782AE5-6ECB-4563-A3C4-7490B2A52DD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF782AE5-6ECB-4563-A3C4-7490B2A52DD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF782AE5-6ECB-4563-A3C4-7490B2A52DD1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54F37574-F86A-43E5-BF9A-EA3B0F979F0C}
+	EndGlobalSection
+EndGlobal

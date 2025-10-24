@@ -1,0 +1,6 @@
+@Ly_Van_Hiep_HostAddress = http://localhost:5004
+
+GET {{Ly_Van_Hiep_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
